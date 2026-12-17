@@ -284,12 +284,8 @@ This application is for educational and research purposes only. The predictions 
 
 ## 🙏 Acknowledgments
 
-- Google's Generative AI for medical advice integration
-- Scikit-learn for machine learning models
-- Streamlit for the application framework
-- All contributors and maintainers
-- Open-source community
-
+- Special thanks to our team lead - Ans Ahmed Khan (https://github.com/Uchiha-byte)
+- Origin Repo: https://github.com/Uchiha-byte/MedNexus
 ## 📈 Future Enhancements
 
 - [ ] Additional disease prediction models
